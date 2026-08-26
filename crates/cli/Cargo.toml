@@ -1,0 +1,13 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+app-core.workspace = true
+clap.workspace = true
+color-eyre.workspace = true
+
+[lints]
+workspace = true
